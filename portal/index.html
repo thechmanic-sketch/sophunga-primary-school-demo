@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lwazi Connect, Sophunga Primary School</title>
+<meta name="description" content="Demo of Lwazi Connect, the school office and parent portal in one.">
+<meta name="theme-color" content="#0b5566">
+<link rel="icon" href="../images/badge-icon.png">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="demo/demo.css">
+</head>
+<body>
+<!-- Demo sign-in: one click, no password. A real school gets the proper sign-in page from the LwaziConnect project. -->
+<div class="login-screen" id="loginScreen">
+ <main class="lg-form">
+  <div class="lg-brand" style="margin:0"><img class="cap" src="../images/badge.png" alt="Sophunga Primary School badge"><span>Sophunga Primary School<br><small style="font-weight:500">Lwazi Connect</small></span></div>
+  <div>
+   <h1>Who is signing in?</h1>
+   <p class="soft">Choose one to go straight in. No password needed. This is a demo. The learners, staff and figures are made up.</p>
+   <div class="who">
+    <button type="button" data-role="parent"><b>Parent</b><span>Marks, homework and messages</span></button>
+    <button type="button" data-role="teacher"><b>Teacher</b><span>Registers, marks and homework</span></button>
+    <button type="button" data-role="principal"><b>Principal</b><span>The whole school on one page</span></button>
+    <button type="button" data-role="admin"><b>Office</b><span>Admissions, notices and store orders</span></button>
+    <button type="button" data-role="learner"><b>Learner</b><span>Timetable, homework and results</span></button>
+   </div>
+  </div>
+  <p class="lg-foot"><a href="../index.html">Back to the school website</a></p>
+ </main>
+ <div class="lg-photo" role="img" aria-label="Learners in a classroom"></div>
+</div>
+
+<!-- Office, teacher, parent and learner -->
+<div id="lc" hidden>
+<a class="skip" href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to the page</a>
+<header class="mob"><span class="lc-school"></span><button type="button" class="link" data-act="account" data-a="">My account</button></header>
+<div class="shell">
+ <aside class="rail">
+  <img class="cap" src="../images/badge.png" alt="Sophunga Primary School badge">
+  <nav id="nav" aria-label="Main"></nav>
+  <span class="lc-school"></span>
+  <div class="me" id="me"></div>
+ </aside>
+ <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</div>
+<div id="print"></div>
+
+<script src="../data/school.js"></script><script src="../data/designs.js"></script>
+<script src="../js/shared.js"></script>
+<script src="demo/sample-school.js"></script>
+<script src="js/app/store.js"></script>
+<script src="js/app/screens.js"></script>
+<script src="js/app/actions.js"></script>
+<script src="demo/website.js"></script>
+</body>
+</html>
